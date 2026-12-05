@@ -211,12 +211,6 @@ function renderMenu(category) {
   `).join("");
 }
 
-buttons.forEach(btn => {
-  btn.addEventListener("click", () => {
-    buttons.forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    renderMenu(btn.dataset.category);
-  });
-});
-
+// Load 9k items by default
+renderMenu("9k");
 renderMenu("9k");
