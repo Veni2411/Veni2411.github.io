@@ -1,0 +1,431 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Font Styles */
+.bbh-bogle-regular {
+    font-family: "BBH Bogle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.plus-jakarta-sans {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.Science-Gothic {
+    font-family: "Science Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "slnt" 0, "wdth" 100, "CTRS" 0;
+}
+
+:root {
+    --lightorange: rgb(241, 139, 66);
+    --sorange: rgb(245, 116, 24);
+    --moreorange: rgb(176, 37, 18);
+    --sogreen: rgb(42, 112, 102);
+    --moregreen: rgb(44, 131, 28);
+    --soverygreen:rgb(5, 46, 11);
+}
+
+/* Body */
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #f1ecec;
+    background-color: var(--sogreen);
+}
+
+/* Header */
+header {
+    width: 100%;
+    height: 100px;
+    background-color: var(--sorange);
+    color: var(--moreorange);
+    padding: 20px;
+}
+
+header main {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    height: 55px;
+    width: auto;
+}
+
+nav#mainNavigation {
+    display: flex;
+    gap: 25px;
+}
+
+.MainmenuButtons a:link,
+.MainmenuButtons a:visited,
+.MainmenuButtons a:active {
+  font-family: "Science Gothic", sans-serif;
+  font-size: 17px;
+  color: #f1e3cb;
+  font-weight: 700;
+  text-decoration: none; 
+  transition: color 0.2s ease;
+}
+
+.MainmenuButtons a:hover {
+    color: var(--sogreen);
+}
+
+/* Banner Section */
+section#banner {
+    background-color: var(--sogreen);
+    background-image: url("css images/sushibanner.jpg");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 340px;
+    padding: 60px 20px;
+    animation: bannerSlide 12s infinite ease-in-out; 
+}
+
+@keyframes bannerSlide {
+    0%, 20% {
+        background-image: url("../bannerimg/banner1.jpg");
+    }
+    24%, 44% {
+        background-image: url("../bannerimg/banner2.jpg");
+    }
+    48%, 68% {
+        background-image: url("../bannerimg/banner3.jpg");
+    }
+    72%, 92% {
+        background-image: url("../bannerimg/banner4.jpg");
+    }
+    100% {
+        background-image: url("../bannerimg/banner5.jpg");
+    }
+}
+
+section#banner main h1,
+section#banner main h5 {
+    font-family: "BBH Bogle", sans-serif;
+    font-size: 80px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 0 var(--soverygreen);
+}
+
+section#banner main button#menu {
+    font-family: "Science Gothic", sans-serif;
+    margin: 30px 24px;
+    padding: 10px 24px;
+    background-color: var(--moreorange);
+    color: var(--moregreen);
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 var(--soverygreen);
+    border-radius: 10px;
+}
+
+section#banner main button#menu:hover,
+.card .buttondetails:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--soverygreen);
+}
+
+/* Promotion Section */
+
+section#promotion {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 25px;
+}
+
+#promoheading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 30px;
+}
+#promoheading a,
+#promoheading a:visited  {
+color: var(--soverygreen);
+}
+
+#promoheading .left h3 {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--soverygreen);
+}
+
+#promoheading .right h3 {
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+    color: var(--soverygreen);
+}
+
+#promocontent {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: var(--sorange);
+    box-shadow: 6px 6px 0 var(--soverygreen);
+    
+}
+
+.card .top {
+    width: 100%;
+    height: 260px;
+    background-color: var(--moreorange);
+    background-size: cover;
+    background-position: center;
+}
+
+.card .bottom {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.card .bottom h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #000;
+}
+
+.card .bottom h5 {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #2b2b2b;
+}
+
+.card .promoperiod {
+    margin-top: 12px;
+    color: #2b2b2b;
+    font-size: 12px;
+}
+
+.card .buttondetails {
+    font-family: "Science Gothic", sans-serif;
+    align-self: center;
+    margin-bottom: 24px;
+    padding: 10px 24px;
+    background-color: var(--moreorange);
+    color: var(--lightorange);
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 var(--soverygreen);
+    transition: transform 0.15s ease;
+}
+
+/* Locations Section */
+
+section#locations {
+    background-color: var(--sorange);
+    color: var(--moreorange);
+    padding: 60px 25px;
+}
+
+section#locations main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+#Locationheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 30px;
+    color: var(--moreorange);
+}
+
+#Locationheader a,
+#Locationheader a:visited  {
+color: var(--moreorange);
+}
+
+
+#Locationheader .Left h2 {
+    font-size: 28px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#Locationheader .Right h2 {
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#Locationcontent {
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+#Locationcontent .left,
+#Locationcontent .right {
+    background-color: var(--moreorange);
+    color: var(--lightorange);
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 6px 6px 0 var(--soverygreen);
+}
+
+#Locationcontent .left { flex: 4; }
+
+#Locationcontent .right {
+    flex: 1;
+    font-size: 24px;
+}
+
+#Locationcontent .right ul { list-style: none; }
+
+#Locationcontent .right ul li {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+#Locationcontent .left img {
+    width: 100%;
+    height: auto;
+    max-height: 540px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Footer Section */
+footer {
+    width: 100%;
+    background-color: var(--soverygreen);
+    color: white;
+    padding: 50px 25px 25px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+footer main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+footer .logo {
+    height: 55px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.footerTop {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+footer h4 {
+    color: var(--moreorange);
+    margin-bottom: 14px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+footer h4:not(:first-child) { margin-top: 24px; }
+
+.footerItem {
+    margin-bottom: 10px;
+    color:var(--lightorange);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footerItem img {
+    height: 20px;
+}
+
+footer a,
+footer a:visited {
+    color: var(--lightorange);
+    text-decoration: none;
+}
+
+footer a:hover,
+.footerItem:hover {
+    color:var(--moreorange);
+}
+
+.footerBottom {
+    border-top: 1px solid #514747;
+    padding-top: 20px;
+    text-align: center;
+    color: #bbb;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* Media Queries */
+@media (max-width: 800px) {
+    nav#mainNavigation {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 12px;
+    }
+
+    #promocontent {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footerTop {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    section#banner main h5 { font-size: 56px; }
+}
+
+@media (max-width: 560px) {
+    header main,
+    #Locationcontent {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav#mainNavigation { justify-content: center; }
+
+    #promocontent,
+    .footerTop {
+        grid-template-columns: 1fr;
+    }
+
+    section#banner main h5 { font-size: 42px; }
+
+    #Locationcontent .right { width: 100%; }
+}

@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Font Styles */
+.bbh-bogle-regular {
+    font-family: "BBH Bogle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.plus-jakarta-sans {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.Science-Gothic {
+    font-family: "Science Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "slnt" 0, "wdth" 100, "CTRS" 0;
+}
+
+:root {
+    --lightorange: rgb(241, 139, 66);
+    --sorange: rgb(245, 116, 24);
+    --moreorange: rgb(176, 37, 18);
+    --sogreen: rgb(42, 112, 102);
+    --moregreen: rgb(44, 131, 28);
+    --soverygreen:rgb(5, 46, 11);
+}
+
+/* Body */
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #f1ecec;
+    background-color: var(--sogreen);
+}
+
+/* Header */
+header {
+    width: 100%;
+    height: 100px;
+    background-color: var(--sorange);
+    color: var(--moreorange);
+    padding: 20px;
+}
+
+header main {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    height: 55px;
+    width: auto;
+}
+
+nav#mainNavigation {
+    display: flex;
+    gap: 25px;
+}
+
+.MainmenuButtons a:link,
+.MainmenuButtons a:visited,
+.MainmenuButtons a:active {
+  font-family: "Science Gothic", sans-serif;
+  font-size: 17px;
+  color: #f1e3cb;
+  font-weight: 700;
+  text-decoration: none; 
+  transition: color 0.2s ease;
+}
+
+.MainmenuButtons a:hover {
+    color: var(--sogreen);
+}
+
+/* news Section */
+
+.news-section {
+    width: 100%;
+    padding: 55px 0 70px;
+    background-color: var(--sogreen);
+}
+
+.news-section main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5vw;
+}
+
+
+.news-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.news-heading h1 {
+    font-family: "BBH Bogle", sans-serif;
+    font-size: 80px;
+    font-weight: 400;
+    color: white;
+    text-shadow: 3px 3px 0 var(--soverygreen);
+    margin-bottom: 8px;
+}
+
+
+.badge {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--soverygreen);
+}
+
+/* NEWS & PROMO GRID */
+
+#promocontent {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+/* PROMO CARD */
+
+.card {
+    background-color: var(--sorange);
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    box-shadow: 5px 5px 0 var(--soverygreen);
+    transition: transform 0.2s ease;
+    min-width: 0;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/* IMAGE */
+
+.card .top {
+    width: 100%;
+    height: 150px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* CARD CONTENT */
+
+.card .bottom {
+    padding: 12px 5px;
+    flex-grow: 1;
+}
+
+.card .bottom h4 {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 19px;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.card .bottom h5 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: white;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.card .promoperiod {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--soverygreen);
+}
+
+/* DETAILS BUTTON */
+
+.card .buttondetails {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 15px;
+    background-color: var(--moreorange);
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--soverygreen);
+    transition: transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.card .buttondetails:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--soverygreen);
+}
+
+.card .buttondetails a:link {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 15px;
+    background-color: var(--moreorange);
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--soverygreen);
+    transition: transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+
+/* Footer */
+footer {
+    width: 100%;
+    background-color: var(--soverygreen);
+    color: white;
+    padding: 50px 25px 25px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+footer main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+footer .logo {
+    height: 55px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.footerTop {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+footer h4 {
+    color: var(--moreorange);
+    margin-bottom: 14px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+footer h4:not(:first-child) { margin-top: 24px; }
+
+.footerItem {
+    margin-bottom: 10px;
+    color:var(--lightorange);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footerItem img {
+    height: 20px;
+}
+
+footer a,
+footer a:visited {
+    color: var(--lightorange);
+    text-decoration: none;
+}
+
+footer a:hover,
+.footerItem:hover {
+    color:var(--moreorange);
+}
+
+.footerBottom {
+    border-top: 1px solid #514747;
+    padding-top: 20px;
+    text-align: center;
+    color: #bbb;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    #promocontent {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    #promocontent {
+        grid-template-columns: 1fr;
+    }
+}

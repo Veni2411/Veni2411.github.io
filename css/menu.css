@@ -1,0 +1,429 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bbh-bogle-regular {
+    font-family: "BBH Bogle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.plus-jakarta-sans {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.Science-Gothic {
+    font-family: "Science Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "slnt" 0, "wdth" 100, "CTRS" 0;
+}
+
+:root {
+    --lightorange: rgb(241, 139, 66);
+    --sorange: rgb(245, 116, 24);
+    --moreorange: rgb(176, 37, 18);
+    --sogreen: rgb(42, 112, 102);
+    --moregreen: rgb(24, 89, 46);
+    --soverygreen:rgb(5, 46, 11);
+}
+
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #f1ecec;
+    background-color: var(--sogreen);
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: var(--sorange);
+    color: var(--moreorange);
+    padding: 20px;
+}
+
+header main {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    height: 55px;
+    width: auto;
+}
+
+nav#mainNavigation {
+    display: flex;
+    gap: 25px;
+}
+
+.MainmenuButtons a:link,
+.MainmenuButtons a:visited,
+.MainmenuButtons a:active {
+  font-family: "Science Gothic", sans-serif;
+  font-size: 17px;
+  color: #f1e3cb;
+  font-weight: 700;
+  text-decoration: none; 
+  transition: color 0.2s ease;
+
+}
+
+.MainmenuButtons a:hover {
+    color: var(--sogreen);
+}
+.menu-section {
+    width: 100%;
+    padding: 55px 0 70px;
+    background-color: var(--sogreen);
+}
+
+.menu-section main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5vw;
+}
+
+
+.menu-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.menu-heading h1 {
+    font-family: "BBH Bogle", sans-serif;
+    font-size: 80px;
+    font-weight: 400;
+    color: white;
+    text-shadow: 3px 3px 0 var(--soverygreen);
+    margin-bottom: 8px;
+}
+
+.menu-heading p {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--soverygreen);
+}
+
+#menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    z-index: 10;
+    margin: 20px auto;
+}
+
+.sushitype {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--lightorange);
+    background-color: var(--moregreen);
+    border:     none;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+    margin-right: 5px;
+    padding: 8px 10px;
+    box-shadow: 4px 4px 0 var(--soverygreen);
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+
+}
+
+.sushitype:hover {
+    cursor: pointer;
+    
+}
+
+.sushitype a:link,
+.sushitype a:visited,
+.sushitype a:active{
+    background-color: var(--moregreen);
+    color: var(--lightorange);  
+}
+
+.sushitype.active {
+    background-color: var(--moreorange);
+    color: #fff;
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--soverygreen);
+}
+#promocontent {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    width: 100%;
+}
+
+.card {
+    background-color: var(--sorange);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 6px 6px 0 var(--soverygreen);
+    transition: transform 0.25s ease;
+    min-width: 0;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+.card .top {
+    width: 100%;
+    height: 260px;
+    background-color: var(--moreorange);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    border-radius: 8px;
+}
+.card .top img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+    transition: transform 0.25s ease;
+}
+.card:hover .top img {
+    transform: scale(1.05);
+}
+
+
+.card .bottom {
+    padding: 13px 5px 8px;
+    flex-grow: 1;
+}
+
+.card .bottom h4 {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.card .bottom p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #fff3e8;
+    margin-bottom: 10px;
+}
+
+.card .menu-price {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 17px;
+    color: var(--soverygreen);
+    font-weight: 800;
+}
+
+
+.card .buttondetails {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 15px;
+    margin-top: 8px;
+    width: 100%;
+
+    background-color: var(--moreorange);
+    color: white;
+
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+    box-shadow: 3px 3px 0 var(--soverygreen);
+
+    transition: transform 0.15s ease,
+                box-shadow 0.15s ease;
+}
+
+.card .buttondetails:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--soverygreen);
+}
+
+footer {
+    width: 100%;
+    background-color: var(--soverygreen);
+    color: white;
+    padding: 50px 25px 25px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+footer main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+footer .logo {
+    height: 55px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.footerTop {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    padding-bottom: 40px;
+}
+
+footer h4 {
+    color: var(--moreorange);
+    margin-bottom: 14px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+footer h4:not(:first-child) { margin-top: 24px; }
+
+.footerItem {
+    margin-bottom: 10px;
+    color:var(--lightorange);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footerItem img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    display: inline-block;
+}
+
+
+footer a,
+footer a:visited {
+    color: var(--lightorange);
+    text-decoration: none;
+}
+
+footer a {
+    transition: color 0.2s ease;
+}
+
+footer a:hover,
+.footerItem:hover {
+    color:var(--moreorange);
+}
+
+.footerItem:hover { 
+    color:var(--moreorange); }
+
+.footerBottom {
+    border-top: 1px solid #514747;
+    padding-top: 20px;
+    text-align: center;
+    color: #bbb;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+@media (max-width: 800px) {
+    nav#mainNavigation {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 12px;
+    }
+
+    #promocontent {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footerTop {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    section#banner main h5 { font-size: 56px; }
+}
+
+@media (max-width: 560px) {
+    header main,
+    #Locationcontent {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav#mainNavigation { justify-content: center; }
+
+    #promocontent,
+    .footerTop {
+        grid-template-columns: 1fr;
+    }
+
+    section#banner main h5 { font-size: 42px; }
+
+    #Locationcontent .right { width: 100%; }
+}
+
+
+
+@media (max-width: 800px) {
+
+    #promocontent {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .menu-heading h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 560px) {
+
+    #promocontent {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .menu-section {
+        padding: 40px 0 50px;
+    }
+
+    .menu-heading h1 {
+        font-size: 35px;
+    }
+
+    .card .top {
+        height: 190px;
+    }
+}

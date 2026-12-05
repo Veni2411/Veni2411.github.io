@@ -1,0 +1,447 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Font Styles */
+.bbh-bogle-regular {
+    font-family: "BBH Bogle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.plus-jakarta-sans {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.Science-Gothic {
+    font-family: "Science Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "slnt" 0, "wdth" 100, "CTRS" 0;
+}
+
+:root {
+    --lightorange: rgb(241, 139, 66);
+    --sorange: rgb(245, 116, 24);
+    --moreorange: rgb(176, 37, 18);
+    --sogreen: rgb(42, 112, 102);
+    --moregreen: rgb(44, 131, 28);
+    --soverygreen: rgb(5, 46, 11);
+}
+
+/* Body */
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #f1ecec;
+    background-color: var(--sogreen);
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+/* Header */
+header {
+    width: 100%;
+    height: 100px;
+    background-color: var(--sorange);
+    color: var(--moreorange);
+    padding: 20px;
+}
+
+header main {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    height: 55px;
+    width: auto;
+}
+
+nav#mainNavigation {
+    display: flex;
+    gap: 25px;
+}
+
+.MainmenuButtons a:link,
+.MainmenuButtons a:visited,
+.MainmenuButtons a:active {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 17px;
+    color: #f1e3cb;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.MainmenuButtons a:hover {
+    color: var(--sogreen);
+}
+
+/* Banner Section */
+section#banner {
+    background-color: var(--sogreen);
+    background-image: url("css images/sushibanner.jpg");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 340px;
+    padding: 60px 20px;
+    animation: bannerSlide 12s infinite ease-in-out; 
+}
+
+@keyframes bannerSlide {
+    0%, 20% {
+        background-image: url("../bannerimg/banner1.jpg");
+    }
+    24%, 44% {
+        background-image: url("../bannerimg/banner2.jpg");
+    }
+    48%, 68% {
+        background-image: url("../bannerimg/banner3.jpg");
+    }
+    72%, 92% {
+        background-image: url("../bannerimg/banner4.jpg");
+    }
+    100% {
+        background-image: url("../bannerimg/banner5.jpg");
+    }
+}
+section#banner main h1,
+section#banner main h5 {
+    font-family: "BBH Bogle", sans-serif;
+    font-size: 80px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 0 var(--soverygreen);
+}
+
+section#banner main h2 {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    text-shadow: 2px 2px 0 var(--soverygreen);
+    margin-top: 12px;
+}
+section#banner main button#menu {
+    font-family: "Science Gothic", sans-serif;
+    margin: 30px 24px;
+    padding: 10px 24px;
+    background-color: var(--moreorange);
+    color: var(--moregreen);
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 var(--soverygreen);
+    border-radius: 10px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+section#banner main button#menu:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--soverygreen);
+}
+
+/* Content Sections */
+.content-section {
+    padding: 70px 0;
+    width: 100%;
+}
+
+#one { background-color: var(--sogreen); }
+#two { background-color: var(--sorange); }
+#three { background-color: var(--moreorange); }
+
+.section-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.text-block {
+    text-align: left;
+}
+
+.tag {
+    display: inline-block;
+    font-family: "Science Gothic", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 6px 14px;
+    background-color: var(--sorange);
+    color: #fff;
+    border-radius: 4px;
+    margin-bottom: 18px;
+    box-shadow: 3px 3px 0 var(--soverygreen);
+}
+
+.tag-dark {
+    background-color: var(--soverygreen);
+    box-shadow: 3px 3px 0 var(--moreorange);
+}
+
+.tag-green {
+    background-color: var(--moregreen);
+    box-shadow: 3px 3px 0 var(--soverygreen);
+}
+
+.text-block h2 {
+    font-family: "BBH Bogle", sans-serif;
+    font-size: 46px;
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 22px;
+    color: #fff;
+    text-shadow: 2px 2px 0 var(--soverygreen);
+}
+
+.text-block p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #f8f5f2;
+}
+
+.feature-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.feature-list li {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #fff;
+}
+
+.cta-button {
+    display: inline-block;
+    font-family: "Science Gothic", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    margin-top: 16px;
+    padding: 12px 28px;
+    background-color: var(--moreorange);
+    color: #fff;
+    box-shadow: 4px 4px 0 var(--soverygreen);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cta-button.btn-green {
+    background-color: var(--moregreen);
+}
+
+.cta-button:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--soverygreen);
+}
+
+/* Responsive Images */
+.image-block {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.feature-img {
+    width: 100%;
+    max-width: 520px;
+    aspect-ratio: 4 / 3; /* Keeps image proportions clean at every screen width */
+    height: auto;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 4px solid #fff;
+    box-shadow: 8px 8px 0 var(--soverygreen);
+    transition: transform 0.3s ease;
+    display: block;
+}
+
+.feature-img:hover {
+    transform: translateY(-4px);
+}
+
+/* Footer Section (Identical to Index) */
+footer {
+    width: 100%;
+    background-color: var(--soverygreen);
+    color: white;
+    padding: 50px 25px 25px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+footer main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+footer .logo {
+    height: 55px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.footerTop {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    padding-bottom: 40px;
+}
+
+footer h4 {
+    color: var(--moreorange);
+    margin-bottom: 14px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+footer h4:not(:first-child) { margin-top: 24px; }
+
+.footerItem {
+    margin-bottom: 10px;
+    color: var(--lightorange);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footerItem img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    display: inline-block;
+}
+
+footer a,
+footer a:visited {
+    color: var(--lightorange);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+footer a:hover,
+.footerItem:hover {
+    color: var(--moreorange);
+}
+
+.footerBottom {
+    border-top: 1px solid #514747;
+    padding-top: 20px;
+    text-align: center;
+    color: #bbb;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* Media Queries */
+@media (max-width: 800px) {
+
+    .section-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .section-grid .image-block {
+        order: 2; 
+    }
+
+    .feature-img {
+        max-width: 100%;
+    }
+
+    .text-block h2 {
+        font-size: 38px;
+    }
+
+    #promocontent {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #Locationcontent {
+        flex-direction: column;
+    }
+
+    .footerTop {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+}
+
+@media (max-width: 560px) {
+
+    section#banner {
+        min-height: 240px;
+        padding: 40px 15px;
+    }
+
+    section#banner main h1,
+    section#banner main h5 {
+        font-size: 40px;
+        letter-spacing: 1px;
+    }
+
+    section#banner main h2 {
+        font-size: 16px;
+    }
+
+    section#banner main button#menu {
+        margin: 20px 0 0;
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .content-section,
+    section#promotion,
+    section#locations {
+        padding: 45px 0;
+    }
+
+    .text-block h2 {
+        font-size: 30px;
+    }
+
+    .text-block p,
+    .feature-list li {
+        font-size: 15px;
+    }
+
+    .cta-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    #promocontent,
+    .footerTop {
+        grid-template-columns: 1fr;
+    }
+
+    #Locationcontent .right {
+        width: 100%;
+        font-size: 20px;
+    }
+
+    footer {
+        padding: 40px 20px 20px;
+    }
+}

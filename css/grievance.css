@@ -1,0 +1,373 @@
+/* Reset & Box Sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Font Classes */
+.bbh-bogle-regular {
+    font-family: "BBH Bogle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.plus-jakarta-sans {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.Science-Gothic {
+    font-family: "Science Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "slnt" 0, "wdth" 100, "CTRS" 0;
+}
+
+/* Color Variables */
+:root {
+    --lightorange: rgb(241, 139, 66);
+    --sorange: rgb(245, 116, 24);
+    --moreorange: rgb(176, 37, 18);
+    --sogreen: rgb(42, 112, 102);
+    --moregreen: rgb(44, 131, 28);
+    --soverygreen: rgb(5, 46, 11);
+}
+
+/* Body */
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: var(--sogreen);
+    background-color: var(--sogreen);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: var(--sorange);
+    color: var(--moreorange);
+    padding: 20px;
+        
+}
+
+header main {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+header .logo {
+    height: 55px;
+    width: auto;
+    margin-left: 130px;
+}
+
+nav#mainNavigation {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-1380%); /* Vertically centers the nav on the right */
+    display: flex;
+    gap: 25px;
+    float: right;
+  justify-content: center; 
+      margin-right: 130px;
+
+}
+
+.MainmenuButtons a:link,
+.MainmenuButtons a:visited,
+.MainmenuButtons a:active {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 17px;
+    color: #f1e3cb;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.MainmenuButtons a:hover {
+    color: var(--sogreen);
+}
+
+
+/* General Main Content Wrapper */
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+/* Grievance Section & Form Card */
+#complaintbox {
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    border: 1px solid #f0ebe3;
+}
+
+#heading {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+#heading h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1d1d1d;
+    margin-bottom: 8px;
+}
+
+#heading p {
+    font-size: 15px;
+    color: #666666;
+}
+
+/* Form Inputs & Layout */
+#Content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 700;
+    font-size: 14px;
+    color: #333333;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    color: #222222;
+    background-color: #fafafa;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 10px;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: var(--moreorange);
+    box-shadow: 0 0 0 4px rgba(176, 37, 18, 0.12);
+}
+
+/* Buttons */
+#complaintbox a {
+    text-decoration: none;
+    display: block;
+    margin-top: 0;
+}
+
+.buttondetails,
+#submit {
+    font-family: "Science Gothic", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 20px;
+    background-color: var(--moreorange);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--soverygreen);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.2s ease;
+    text-transform: uppercase;
+    width: 100%;
+    text-align: center;
+}
+
+.buttondetails:hover,
+#submit:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--soverygreen);
+    background-color: #901e0e;
+}
+
+.buttondetails:active,
+#submit:active {
+    transform: scale(0.99);
+}
+
+/* Thanks Section */
+section#thanks {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;   
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;
+    padding: 40px 20px;
+    gap: 20px;              
+}
+
+section#thanks h1 {
+    font-family: "BBH Bogle", sans-serif;
+    font-size: 64px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #fff;
+    text-shadow: 3px 3px 0 var(--soverygreen);
+    margin: 0;              
+}
+
+#thanks a {
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+footer {
+    width: 100%;
+    background-color: var(--soverygreen);
+    color: white;
+    padding: 50px 25px 25px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+footer main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+footer .logo {
+    height: 20px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.footerTop {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    padding-bottom: 40px;
+}
+
+footer h4 {
+    color: var(--moreorange);
+    margin-bottom: 14px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+footer h4:not(:first-child) { margin-top: 24px; }
+
+.footerItem {
+    margin-bottom: 10px;
+    color:var(--lightorange);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footerItem img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    display: inline-block;
+}
+
+
+footer a,
+footer a:visited {
+    color: var(--lightorange);
+    text-decoration: none;
+}
+
+footer a {
+    transition: color 0.2s ease;
+}
+
+footer a:hover,
+.footerItem:hover {
+    color:var(--moreorange);
+}
+
+.footerItem:hover { 
+    color:var(--moreorange); }
+
+.footerBottom {
+    border-top: 1px solid #514747;
+    padding-top: 20px;
+    text-align: center;
+    color: #bbb;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* Media Queries */
+@media (max-width: 900px) {
+    header main {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav#mainNavigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .footerTop {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    header main {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav#mainNavigation { 
+        justify-content: center; 
+        gap: 10px;
+    }
+
+    .footerTop {
+        grid-template-columns: 1fr;
+    }
+}
