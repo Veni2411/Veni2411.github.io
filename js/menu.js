@@ -219,5 +219,4 @@ buttons.forEach(btn => {
   });
 });
 
-// Load 9k items by default
 renderMenu("9k");
