@@ -390,33 +390,65 @@ footer a:hover,
     color: #bbb;
     font-size: 13px;
     margin-top: 30px;
+}@media (max-width: 800px) {
+    nav#mainNavigation {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 12px;
+    }
+
+    #promocontent {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .footerTop {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    section#banner main h5 { 
+        font-size: 56px; 
+    }
+
+    .menu-heading h1 {
+        font-size: 40px;
+    }
 }
 
 @media (max-width: 560px) {
-    /* Stack the header contents vertically so the logo and nav have their own rows */
-    header {
-        height: auto; /* Let the header expand naturally to fit content */
-        padding: 15px;
-    }
-
-    header main {
+    header main,
+    #Locationcontent {
         flex-direction: column;
-        gap: 15px;
-        align-items: center;
-        text-align: center;
+        gap: 20px;
     }
 
-    /* Center and wrap the navigation links neatly on smaller screens */
-    nav#mainNavigation {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px 15px; /* Spacing between rows and columns of links */
+    nav#mainNavigation { 
+        justify-content: center; 
     }
 
-    .MainmenuButtons a:link,
-    .MainmenuButtons a:visited,
-    .MainmenuButtons a:active {
-        font-size: 14px; /* Slightly smaller text so they don't crowd each other */
+    #promocontent,
+    .footerTop {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    section#banner main h5 { 
+        font-size: 42px; 
+    }
+
+    #Locationcontent .right { 
+        width: 100%; 
+    }
+
+    .menu-section {
+        padding: 40px 0 50px;
+    }
+
+    .menu-heading h1 {
+        font-size: 35px;
+    }
+
+    .card .top {
+        height: 190px;
     }
 }
