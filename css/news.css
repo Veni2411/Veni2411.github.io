@@ -151,9 +151,10 @@ nav#mainNavigation {
 
 .card .top {
     width: 100%;
-    height: 150px;
+    height: 180px; 
+    background-color: var(--moreorange); 
     background-position: center;
-    background-size: cover;
+    background-size: contain; 
     background-repeat: no-repeat;
 }
 
