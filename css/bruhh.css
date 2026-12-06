@@ -392,47 +392,31 @@ footer a:hover,
     margin-top: 30px;
 }
 
-/* Media Queries */
-@media (max-width: 800px) {
-    /* Tablet view: wrap navigation, change grids to 2 columns, and scale down banner text */
-    nav#mainNavigation {
-        flex-wrap: wrap;
-        justify-content: flex-end;
-        gap: 12px;
-    }
-
-    #promocontent,
-    .footerTop {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    section#banner main h5 { 
-        font-size: 56px; 
-    }
-}
-
 @media (max-width: 560px) {
-    /* Mobile view: stack elements vertically, use single-column grids, and scale everything to fit phone screens */
-    header main,
-    #Locationcontent {
+    /* Stack the header contents vertically so the logo and nav have their own rows */
+    header {
+        height: auto; /* Let the header expand naturally to fit content */
+        padding: 15px;
+    }
+
+    header main {
         flex-direction: column;
-        gap: 20px;
+        gap: 15px;
+        align-items: center;
+        text-align: center;
     }
 
-    nav#mainNavigation { 
-        justify-content: center; 
+    /* Center and wrap the navigation links neatly on smaller screens */
+    nav#mainNavigation {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 15px; /* Spacing between rows and columns of links */
     }
 
-    #promocontent,
-    .footerTop {
-        grid-template-columns: 1fr;
-    }
-
-    section#banner main h5 { 
-        font-size: 42px; 
-    }
-
-    #Locationcontent .right { 
-        width: 100%; 
+    .MainmenuButtons a:link,
+    .MainmenuButtons a:visited,
+    .MainmenuButtons a:active {
+        font-size: 14px; /* Slightly smaller text so they don't crowd each other */
     }
 }
