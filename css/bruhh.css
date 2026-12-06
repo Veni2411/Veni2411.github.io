@@ -394,38 +394,45 @@ footer a:hover,
 
 /* Media Queries */
 @media (max-width: 800px) {
+    /* Tablet view: wrap navigation, change grids to 2 columns, and scale down banner text */
     nav#mainNavigation {
         flex-wrap: wrap;
         justify-content: flex-end;
         gap: 12px;
     }
 
-    #promocontent {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
+    #promocontent,
     .footerTop {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    section#banner main h5 { font-size: 56px; }
+    section#banner main h5 { 
+        font-size: 56px; 
+    }
 }
 
 @media (max-width: 560px) {
+    /* Mobile view: stack elements vertically, use single-column grids, and scale everything to fit phone screens */
     header main,
     #Locationcontent {
         flex-direction: column;
         gap: 20px;
     }
 
-    nav#mainNavigation { justify-content: center; }
+    nav#mainNavigation { 
+        justify-content: center; 
+    }
 
     #promocontent,
     .footerTop {
         grid-template-columns: 1fr;
     }
 
-    section#banner main h5 { font-size: 42px; }
+    section#banner main h5 { 
+        font-size: 42px; 
+    }
 
-    #Locationcontent .right { width: 100%; }
+    #Locationcontent .right { 
+        width: 100%; 
+    }
 }
