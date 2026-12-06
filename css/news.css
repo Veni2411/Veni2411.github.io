@@ -295,14 +295,67 @@ footer a:hover,
 
 /* RESPONSIVE */
 
-@media (max-width: 800px) {
+@media only screen and (max-width: 800px) {
+    nav#mainNavigation {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 12px;
+    }
+
     #promocontent {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .footerTop {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .news-heading h1 {
+        font-size: 56px;
     }
 }
 
-@media (max-width: 560px) {
-    #promocontent {
+@media only screen and (max-width: 560px) {
+    header {
+        height: auto;
+        padding: 15px;
+    }
+
+    header main {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+        text-align: center;
+    }
+
+    nav#mainNavigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 14px;
+    }
+
+    .MainmenuButtons a:link,
+    .MainmenuButtons a:visited,
+    .MainmenuButtons a:active {
+        font-size: 14px;
+    }
+
+    .news-section {
+        padding: 40px 0 50px;
+    }
+
+    .news-heading h1 {
+        font-size: 38px;
+    }
+
+    .badge {
+        font-size: 18px;
+    }
+
+    #promocontent,
+    .footerTop {
         grid-template-columns: 1fr;
+        gap: 20px;
     }
 }
