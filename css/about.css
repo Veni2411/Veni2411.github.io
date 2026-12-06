@@ -354,42 +354,35 @@ footer a:hover,
     margin-top: 30px;
 }
 
-/* Media Queries */
-@media (max-width: 800px) {
-
-    .section-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
-    .section-grid .image-block {
-        order: 2; 
-    }
-
-    .feature-img {
-        max-width: 100%;
-    }
-
-    .text-block h2 {
-        font-size: 38px;
-    }
-
-    #promocontent {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    #Locationcontent {
-        flex-direction: column;
-    }
-
-    .footerTop {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 25px;
-    }
-}
-
 @media (max-width: 560px) {
+    /* Stack the header elements vertically on mobile */
+    header {
+        height: auto;
+        padding: 15px;
+    }
 
+    header main {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Center and space out the navigation links cleanly */
+    nav#mainNavigation {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 14px;
+    }
+
+    .MainmenuButtons a:link,
+    .MainmenuButtons a:visited,
+    .MainmenuButtons a:active {
+        font-size: 14px;
+    }
+
+    /* Keep the rest of your existing mobile rules below... */
     section#banner {
         min-height: 240px;
         padding: 40px 15px;
