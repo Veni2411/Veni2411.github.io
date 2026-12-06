@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -32,7 +31,7 @@
     --moreorange: rgb(176, 37, 18);
     --sogreen: rgb(42, 112, 102);
     --moregreen: rgb(24, 89, 46);
-    --soverygreen:rgb(5, 46, 11);
+    --soverygreen: rgb(5, 46, 11);
 }
 
 img {
@@ -79,26 +78,26 @@ nav#mainNavigation {
 .MainmenuButtons a:link,
 .MainmenuButtons a:visited,
 .MainmenuButtons a:active {
-  font-family: "Science Gothic", sans-serif;
-  font-size: 17px;
-  color: #f1e3cb;
-  font-weight: 700;
-  text-decoration: none; 
-  transition: color 0.2s ease;
+    font-family: "Science Gothic", sans-serif;
+    font-size: 17px;
+    color: #f1e3cb;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease;
 }
 
 .MainmenuButtons a:hover {
     color: var(--sogreen);
 }
 
+/* Main Locations Section */
 #Locationcontent {
     width: 100%;
-    padding: 65px 5vw 80px;
+    padding: 55px 5vw 80px;
     background-color: var(--sogreen);
 }
 
-/* heading */
-
+/* Heading */
 .location-heading {
     text-align: center;
     margin-bottom: 35px;
@@ -117,18 +116,16 @@ nav#mainNavigation {
     font-family: "Science Gothic", sans-serif;
     font-size: 25px;
     font-weight: 700;
-    color: var(--soverygreen    );
+    color: var(--soverygreen);
     margin-bottom: 20px;
-
 }
 
-/* map */
-
+/* Map */
 .location-map {
     width: 100%;
     max-width: 1200px;
     height: 430px;
-    margin: 0 auto 45px;
+    margin: 0 auto 50px;
     overflow: hidden;
     border: 4px solid white;
     box-shadow: 7px 7px 0 var(--soverygreen);
@@ -139,29 +136,47 @@ nav#mainNavigation {
     height: 100%;
     object-fit: cover;
     display: block;
+    border-radius: 0;
 }
 
-/* location grid */
+/* City Sections */
+.city-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 45px;
+}
 
+.city-section h2 {
+    font-family: "BBH Bogle", sans-serif;
+    font-size: 42px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #f1e3cb;
+    text-shadow: 2px 2px 0 var(--soverygreen);
+    border-bottom: 3px solid var(--sorange);
+    padding-bottom: 8px;
+    margin-bottom: 25px;
+}
+
+/* Location Grid */
 .location-grid {
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
-
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
 
-/* location card */
-
+/* Location Card (Matched to News/Promo Cards) */
 .location-card {
     background-color: var(--sorange);
     color: white;
-    padding: 25px;
+    padding: 20px;
     display: flex;
     flex-direction: column;
-    box-shadow: 5px 5px 0 var(--moreorange);
+    justify-content: space-between;
+    box-shadow: 5px 5px 0 var(--soverygreen);
     transition: transform 0.2s ease;
     min-width: 0;
 }
@@ -172,93 +187,91 @@ nav#mainNavigation {
 
 .location-card h3 {
     font-family: "Science Gothic", sans-serif;
-    font-size: 20px;
-    color:var(--moregreen);
-    margin-bottom: 15px;
+    font-size: 19px;
+    font-weight: 700;
+    color: white;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid var(--moreorange);
 }
 
-/* location info */
-
+/* Location Info */
 .location-info {
     flex-grow: 1;
 }
 
 .location-info h4 {
     font-family: "Science Gothic", sans-serif;
-    font-size: 14px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
     color: var(--soverygreen);
-    margin-top: 15px;
-    margin-bottom: 5px;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+.location-info h4:first-child {
+    margin-top: 0;
 }
 
 .location-info p {
     font-family: "Plus Jakarta Sans", sans-serif;
     font-size: 13px;
+    font-weight: 400;
     color: white;
-    line-height: 1.6;
+    line-height: 1.5;
     margin-bottom: 8px;
 }
 
-.location-link,
-.location-link:visited {
+/* Prevent Blue Links Inside Cards */
+.location-card a:link,
+.location-card a:visited,
+.location-card a:active,
+.location-link:link,
+.location-link:visited,
+.location-link:active {
     display: inline-block;
-    color: white;
+    font-family: "Plus Jakarta Sans", sans-serif;
     font-size: 13px;
-    line-height: 1.7;
-    text-decoration: none;
+    font-weight: 600;
+    color: white;
+    line-height: 1.6;
+    text-decoration: underline;
+    text-decoration-color: var(--soverygreen);
+    text-underline-offset: 3px;
     transition: color 0.2s ease;
 }
 
+.location-card a:hover,
 .location-link:hover {
     color: var(--soverygreen);
-    text-decoration: underline;
 }
 
-.city-section {
-    margin-bottom: 30px; 
-}
-
-.city-section h2 {
-    margin: 40px 100px;
-    padding: 10px;
-    font-family: "Plus Jakarta Sans", sans-serif;
-    font-size: 40px;
+/* Optional Button Style for Maps/Directions Links (Matches .buttondetails) */
+.location-card a.location-btn:link,
+.location-card a.location-btn:visited {
+    display: inline-block;
+    margin-top: 14px;
+    font-family: "Science Gothic", sans-serif;
+    font-size: 13px;
     font-weight: 700;
-    color: #f1e3cb;
+    padding: 9px 15px;
+    background-color: var(--moreorange);
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 3px 3px 0 var(--soverygreen);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-@media (max-width: 800px) {
-    .location-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .location-map {
-        height: 350px;
-    }
-
-    .location-heading h1 {
-        font-size: 40px;
-    }
+.location-card a.location-btn:hover {
+    color: white;
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--soverygreen);
 }
 
-@media (max-width: 560px) {
-    .location-grid {
-        grid-template-columns: 1fr;
-    }
-
-    #Locationcontent {
-        padding: 45px 6vw 60px;
-    }
-
-    .location-map {
-        height: 250px;
-    }
-
-    .location-heading h1 {
-        font-size: 35px;
-    }
-}
-
+/* Footer */
 footer {
     width: 100%;
     background-color: var(--soverygreen);
@@ -295,11 +308,13 @@ footer h4 {
     font-weight: 700;
 }
 
-footer h4:not(:first-child) { margin-top: 24px; }
+footer h4:not(:first-child) {
+    margin-top: 24px;
+}
 
 .footerItem {
     margin-bottom: 10px;
-    color:var(--lightorange);
+    color: var(--lightorange);
     font-size: 14px;
     cursor: pointer;
 }
@@ -309,26 +324,23 @@ footer h4:not(:first-child) { margin-top: 24px; }
     height: 20px;
     object-fit: contain;
     display: inline-block;
+    vertical-align: middle;
+    margin-right: 4px;
+    border-radius: 0;
 }
 
-
-footer a,
-footer a:visited {
+footer a:link,
+footer a:visited,
+footer a:active {
     color: var(--lightorange);
     text-decoration: none;
-}
-
-footer a {
     transition: color 0.2s ease;
 }
 
 footer a:hover,
 .footerItem:hover {
-    color:var(--moreorange);
+    color: var(--moreorange);
 }
-
-.footerItem:hover { 
-    color:var(--moreorange); }
 
 .footerBottom {
     border-top: 1px solid #514747;
@@ -339,6 +351,7 @@ footer a:hover,
     margin-top: 30px;
 }
 
+/* Responsive Breakpoints */
 @media (max-width: 800px) {
     nav#mainNavigation {
         flex-wrap: wrap;
@@ -346,66 +359,72 @@ footer a:hover,
         gap: 12px;
     }
 
-    #promocontent {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .footerTop {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    section#banner main h5 { font-size: 56px; }
-}
-
-@media (max-width: 560px) {
-    header main,
-    #Locationcontent {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav#mainNavigation { justify-content: center; }
-
-    #promocontent,
-    .footerTop {
-        grid-template-columns: 1fr;
-    }
-
-    section#banner main h5 { font-size: 42px; }
-
-    #Locationcontent .right { width: 100%; }
-}
-
-
-
-@media (max-width: 800px) {
-
-    #promocontent {
+    .location-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 22px;
     }
 
-    .menu-heading h1 {
-        font-size: 40px;
+    .location-map {
+        height: 350px;
+    }
+
+    .location-heading h1 {
+        font-size: 45px;
+    }
+
+    .location-heading p {
+        font-size: 19px;
+    }
+
+    .city-section h2 {
+        font-size: 32px;
+    }
+
+    .footerTop {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
 @media (max-width: 560px) {
+    header {
+        height: auto;
+    }
 
-    #promocontent {
+    header main {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav#mainNavigation {
+        justify-content: center;
+    }
+
+    #Locationcontent {
+        padding: 40px 6vw 60px;
+    }
+
+    .location-grid {
         grid-template-columns: 1fr;
         gap: 20px;
     }
 
-    .menu-section {
-        padding: 40px 0 50px;
+    .location-map {
+        height: 250px;
     }
 
-    .menu-heading h1 {
+    .location-heading h1 {
         font-size: 35px;
     }
 
-    .card .top {
-        height: 190px;
+    .location-heading p {
+        font-size: 16px;
+    }
+
+    .city-section h2 {
+        font-size: 28px;
+    }
+
+    .footerTop {
+        grid-template-columns: 1fr;
     }
 }
